@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__
+pretrained_models
+outputs
+util_scripts
+tmp
+log_*
+mbrl/demonstrations
+.gitignore
+*_preprocessed
+*.log
+.git
